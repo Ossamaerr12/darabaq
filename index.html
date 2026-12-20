@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="دار عَبَق للعطور الفاخرة — عطور شرقية سعودية معاصرة من العود والعنبر وورد الطائف. شحن سريع لكافة مناطق المملكة." />
+  <title>دار عَبَق | DAR ABAQ — عطور شرقية فاخرة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Luxury Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-brand">دار عَبَق</div>
+    <div class="preloader-line"></div>
+    <div class="preloader-latin">DAR ABAQ • RIYADH</div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-ar">دار عَبَق</span>
+        <span class="brand-en">DAR ABAQ</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home" class="active">الرئيسية</a></li>
+        <li><a href="#collection">المجموعة</a></li>
+        <li><a href="#pyramid">الهرم العطري</a></li>
+        <li><a href="#story">قصة الدار</a></li>
+        <li><a href="#reviews">آراء العملاء</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-btn" id="cartToggle" aria-label="فتح سلة التسوق">
+          <span>السلة</span>
+          <span class="cart-badge" id="cartBadge">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Slide Menu -->
+  <nav class="mobile-menu" id="mobileMenu" aria-label="قائمة الجوال">
+    <a href="#home">الرئيسية</a>
+    <a href="#collection">المجموعة</a>
+    <a href="#pyramid">الهرم العطري</a>
+    <a href="#story">قصة الدار</a>
+    <a href="#reviews">آراء العملاء</a>
+    <a href="#vip">نادي الدار</a>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-overlay"></div>
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow">الرياض • المملكة العربية السعودية</span>
+        <h1 class="hero-title">
+          عطور تُصاغ بروح<br />
+          <span class="gold-accent">الأصالة والفخامة</span>
+        </h1>
+        <p class="hero-subtitle">
+          توليفات شرقية معاصرة من أندر أخشاب العود الكمبودي وورد الطائف وعنبر نجد،
+          بتوازن يجمع هيبة التراث السعودي ورقي العطور العالمية.
+        </p>
+        <div class="hero-cta">
+          <a href="#collection" class="btn btn-primary">اكتشف المجموعة</a>
+          <a href="#story" class="btn btn-outline">قصة الدار</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <strong>+12 ساعة</strong>
+            <span>ثبات مضمون</span>
+          </div>
+          <div class="metric-item">
+            <strong>شحن مجاني</strong>
+            <span>للطلبات فوق 350 ر.س</span>
+          </div>
+          <div class="metric-item">
+            <strong>تغليف هدايا</strong>
+            <span>ملكي مع كل طلب</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-mouse"></div>
+      <span>استكشف</span>
+    </div>
+  </section>
+
+  <!-- Marquee Ticker -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="marquee-item"><i class="marquee-dot"></i>زيوت طبيعية معتّقة 100%</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>شحن سريع للرياض وجدة والدمام وكافة المدن</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>خصم 10% بكود ABAQ10</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>دفع آمن عبر مدى وApple Pay وتمارا</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>ضمان ذهبي للاستبدال والاسترجاع</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>زيوت طبيعية معتّقة 100%</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>شحن سريع للرياض وجدة والدمام وكافة المدن</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>خصم 10% بكود ABAQ10</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>دفع آمن عبر مدى وApple Pay وتمارا</span>
+      <span class="marquee-item"><i class="marquee-dot"></i>ضمان ذهبي للاستبدال والاسترجاع</span>
+    </div>
+  </div>
+
+  <!-- Collection Section -->
+  <section id="collection">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">الإصدارات المختارة</span>
+        <h2 class="section-title">مجموعة دار عَبَق الفاخرة</h2>
+        <p class="section-desc">
+          اختر الحجم المناسب لك واستمتع بتجربة عطرية متكاملة مع تغليف فاخر وشحن سريع داخل المملكة.
+          الأسعار تشمل ضريبة القيمة المضافة.
+        </p>
+      </div>
+
+      <div class="filter-tabs reveal" role="tablist" aria-label="تصفية العطور">
+        <button type="button" class="filter-tab active" data-filter="all">الكل</button>
+        <button type="button" class="filter-tab" data-filter="oud">العود</button>
+        <button type="button" class="filter-tab" data-filter="amber">العنبر والزعفران</button>
+        <button type="button" class="filter-tab" data-filter="rose">الورد</button>
+        <button type="button" class="filter-tab" data-filter="musk">المسك</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid"></div>
+    </div>
+  </section>
+
+  <!-- Interactive Fragrance Pyramid -->
+  <section class="pyramid-section" id="pyramid">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">هندسة النوتات</span>
+        <h2 class="section-title">استكشف الهرم العطري</h2>
+        <p class="section-desc">
+          تعرّف على تناغم القمة والقلب والقاعدة ومؤشرات الثبات والفوحان لكل إصدار من إصدارات الدار.
+        </p>
+      </div>
+
+      <div class="pyramid-layout reveal">
+        <div class="pyramid-selector" id="pyramidSelector"></div>
+
+        <div class="pyramid-panel">
+          <div class="pyramid-head">
+            <h3 id="pyrTitle">عود الملوك</h3>
+            <span id="pyrCategory">مجموعة العود النادر</span>
+          </div>
+
+          <div class="pyramid-tiers">
+            <div class="tier-row">
+              <span class="tier-label">قمة العطر</span>
+              <span class="tier-value" id="pyrTop"></span>
+            </div>
+            <div class="tier-row">
+              <span class="tier-label">قلب العطر</span>
+              <span class="tier-value" id="pyrHeart"></span>
+            </div>
+            <div class="tier-row">
+              <span class="tier-label">قاعدة العطر</span>
+              <span class="tier-value" id="pyrBase"></span>
+            </div>
+          </div>
+
+          <div class="bars-grid">
+            <div>
+              <div class="bar-item-head"><span>الثبات</span><strong id="barLongevityVal">0%</strong></div>
+              <div class="bar-track"><div class="bar-fill" id="barLongevity"></div></div>
+            </div>
+            <div>
+              <div class="bar-item-head"><span>الفوحان</span><strong id="barSillageVal">0%</strong></div>
+              <div class="bar-track"><div class="bar-fill" id="barSillage"></div></div>
+            </div>
+            <div>
+              <div class="bar-item-head"><span>الفخامة والتركيز</span><strong id="barRichnessVal">0%</strong></div>
+              <div class="bar-track"><div class="bar-fill" id="barRichness"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Heritage & Craftsmanship -->
+  <section id="story">
+    <div class="container">
+      <div class="story-grid">
+        <div class="story-media reveal">
+          <img src="assets/images/craft-mabkhara.jpg" alt="حرفية صناعة العود والبخور في دار عبق" />
+          <div class="story-badge">
+            <strong>2008</strong>
+            <span>بداية الإرث في الرياض</span>
+          </div>
+        </div>
+
+        <div class="story-content reveal reveal-delay-1">
+          <span class="section-kicker">قصتنا وحرفيتنا</span>
+          <h2>حكاية شغف تمتد من جذور العود إلى قلب الرياض</h2>
+          <p>
+            في دار عَبَق، نؤمن أن العطر ليس مجرد رائحة عابرة، بل بصمة شخصية وحضور يُحفر في الذاكرة.
+            نختار زيوتنا الخام بعناية من مصادرها الأصيلة؛ من غابات العود القديمة إلى بساتين الورد في الطائف،
+            ثم نُعتّقها ببطء داخل مختبراتنا لضمان نقاء استثنائي وثبات لا يبهت.
+          </p>
+          <p>
+            تُعبأ كل زجاجة يدوياً وتُختم بشريط ذهبي فاخر، لتصلك جاهزة للاقتناء أو للإهداء بأسلوب يليق بذوقك.
+          </p>
+
+          <div class="stats-row">
+            <div class="stat-box">
+              <strong data-count="18" data-suffix="+">0</strong>
+              <span>عاماً من الخبرة</span>
+            </div>
+            <div class="stat-box">
+              <strong data-count="42" data-suffix="">0</strong>
+              <span>مكوناً عطرياً نادراً</span>
+            </div>
+            <div class="stat-box">
+              <strong data-count="15" data-suffix="K+">0</strong>
+              <span>عميل في المملكة</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Privileges -->
+  <section>
+    <div class="container">
+      <div class="privileges-grid">
+        <div class="privilege-card reveal">
+          <div class="privilege-icon">✦</div>
+          <h3>تغليف هدايا فاخر</h3>
+          <p>علبة مخملية سوداء ممهورة بالذهب مع كرت إهداء مطبوع برسالتك مجاناً.</p>
+        </div>
+        <div class="privilege-card reveal reveal-delay-1">
+          <div class="privilege-icon">◈</div>
+          <h3>شحن سريع للسعودية</h3>
+          <p>توصيل خلال 24 ساعة داخل الرياض، ومن 2 إلى 4 أيام عمل لكافة مناطق المملكة.</p>
+        </div>
+        <div class="privilege-card reveal reveal-delay-2">
+          <div class="privilege-icon">❖</div>
+          <h3>عينة تجربة مع كل عطر</h3>
+          <p>جرب العينة المرفقة أولاً؛ وإن لم يناسبك العطر يمكنك استبداله أو استرجاعه خلال 14 يوماً.</p>
+        </div>
+        <div class="privilege-card reveal reveal-delay-3">
+          <div class="privilege-icon">✧</div>
+          <h3>دفع مرن وآمن</h3>
+          <p>ندعم مدى، Apple Pay، فيزا، ماستركارد، وخيارات التقسيط الميسر عبر تمارا وتابي.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="reviews-section" id="reviews">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-kicker">ثقة عملائنا</span>
+        <h2 class="section-title">ماذا يقول عملاؤنا في المملكة</h2>
+      </div>
+
+      <div class="reviews-grid">
+        <article class="review-card reveal">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">«عطر عود الملوك فخم جداً وثباته على الثوب تعدّى اليوم الكامل. التغليف يبيض الوجه للإهداء، والتوصيل في الرياض وصلني في نفس اليوم.»</p>
+          <div class="reviewer">
+            <strong>فيصل العتيبي</strong>
+            <span>الرياض • عميل موثق</span>
+          </div>
+        </article>
+        <article class="review-card reveal reveal-delay-1">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">«ورد الطائف عندهم رايق وموزون بشكل مذهل، بدون حدة مزعجة. أخذت منه 100 مل ورجعت طلبت مسك الدرعية للاستخدام اليومي.»</p>
+          <div class="reviewer">
+            <strong>نورة السبيعي</strong>
+            <span>جدة • عميلة موثقة</span>
+          </div>
+        </article>
+        <article class="review-card reveal reveal-delay-2">
+          <div class="stars">★★★★★</div>
+          <p class="review-text">«زعفران العلا من أجمل العطور اللي جربتها هذا العام. مزيج اللبان مع الزعفران والعنبر يعطيك حضور مختلف تماماً في المناسبات.»</p>
+          <div class="reviewer">
+            <strong>عبدالرحمن الدوسري</strong>
+            <span>الخبر • عميل موثق</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIP Club -->
+  <section id="vip">
+    <div class="container">
+      <div class="vip-box reveal">
+        <span class="section-kicker">نادي دار عَبَق</span>
+        <h2>احصل على خصم 10% على طلبك الأول</h2>
+        <p>اشترك لتصلك دعوات الإصدارات المحدودة، ومواسم دهن العود النادر، وعروض النادي الحصرية قبل الجميع.</p>
+        <form class="vip-form" id="vipForm" novalidate>
+          <input type="email" id="vipEmail" placeholder="أدخل بريدك الإلكتروني" aria-label="البريد الإلكتروني" required />
+          <button type="submit" class="btn btn-primary">اشترك الآن</button>
+        </form>
+        <div class="vip-note">يمكنك أيضاً استخدام الكود <strong style="color: var(--gold-light);">ABAQ10</strong> مباشرة داخل سلة التسوق.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand" style="margin-bottom: 1rem;">
+            <span class="brand-ar">دار عَبَق</span>
+            <span class="brand-en">DAR ABAQ • RIYADH</span>
+          </div>
+          <p>دار عطور سعودية فاخرة متخصصة في توليفات العود والعنبر وورد الطائف. صُممت بشغف لتليق بذوقك.</p>
+          <div class="payment-badges">
+            <span class="pay-badge">مدى</span>
+            <span class="pay-badge">Apple Pay</span>
+            <span class="pay-badge">تمارا</span>
+            <span class="pay-badge">تابي</span>
+            <span class="pay-badge">Visa</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#collection">جميع العطور</a></li>
+            <li><a href="#pyramid">الهرم العطري</a></li>
+            <li><a href="#story">قصة الدار</a></li>
+            <li><a href="#reviews">آراء العملاء</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>خدمة العملاء</h4>
+          <ul>
+            <li><a href="#vip">الضمان الذهبي</a></li>
+            <li><a href="#vip">الشحن والتوصيل</a></li>
+            <li><a href="#vip">سياسة الاستبدال</a></li>
+            <li><a href="#vip">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <p>الرياض، طريق الملك فهد، حي العليا</p>
+          <p style="margin-top: 0.45rem;">care@darabaq.sa</p>
+          <p style="margin-top: 0.45rem;" dir="ltr">+966 11 000 0000</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 دار عَبَق للعطور الفاخرة. جميع الحقوق محفوظة.</span>
+        <span>جميع الأسعار بالريال السعودي (ر.س) وتشمل ضريبة القيمة المضافة</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Backdrop Overlay -->
+  <div class="backdrop" id="backdrop"></div>
+
+  <!-- Slide-Over Cart Drawer -->
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة التسوق">
+    <div class="drawer-header">
+      <h3>سلة التسوق</h3>
+      <button type="button" class="icon-close" id="drawerClose" aria-label="إغلاق السلة">×</button>
+    </div>
+
+    <div class="shipping-progress">
+      <span id="shippingText">أضف 350 ر.س للحصول على شحن مجاني داخل المملكة</span>
+      <div class="shipping-track"><div class="shipping-fill" id="shippingFill"></div></div>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="كود الخصم (جرّب ABAQ10)" aria-label="كود الخصم" />
+        <button type="button" id="applyPromoBtn">تطبيق</button>
+      </div>
+      <div class="totals-list">
+        <div class="total-line"><span>المجموع الفرعي</span><span id="cartSubtotal">0 ر.س</span></div>
+        <div class="total-line"><span>الخصم</span><span id="cartDiscount">0 ر.س</span></div>
+        <div class="total-line"><span>الشحن</span><span id="cartShipping">0 ر.س</span></div>
+        <div class="total-line grand"><span>الإجمالي (شامل الضريبة)</span><span id="cartTotal">0 ر.س</span></div>
+      </div>
+      <button type="button" class="btn btn-primary" id="checkoutBtn" style="width: 100%;">إتمام الطلب</button>
+    </div>
+  </aside>
+
+  <!-- Quick View Modal -->
+  <div class="modal" id="qvModal" role="dialog" aria-modal="true" aria-label="معاينة العطر">
+    <button type="button" class="icon-close modal-close" id="qvClose" aria-label="إغلاق">×</button>
+    <div class="qv-grid">
+      <div class="qv-image">
+        <img id="qvImage" src="" alt="" />
+      </div>
+      <div class="qv-content">
+        <span class="product-category" id="qvCategory"></span>
+        <h3 id="qvName"></h3>
+        <p id="qvDesc" style="color: var(--sand); font-size: 0.94rem;"></p>
+        <div class="qv-notes-box">
+          <div><strong>القمة:</strong> <span id="qvTop"></span></div>
+          <div><strong>القلب:</strong> <span id="qvHeart"></span></div>
+          <div><strong>القاعدة:</strong> <span id="qvBase"></span></div>
+        </div>
+        <div class="size-selector">
+          <button type="button" class="size-pill" data-qv-size="50">50 مل</button>
+          <button type="button" class="size-pill active" data-qv-size="100">100 مل</button>
+        </div>
+        <div class="product-footer" style="border-top: none; padding-top: 0;">
+          <div class="product-price">
+            <strong id="qvPrice">0 ر.س</strong>
+            <span>شامل الضريبة</span>
+          </div>
+          <button type="button" class="btn btn-primary" id="qvAddBtn">أضف للسلة</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Confirmation Modal -->
+  <div class="modal checkout-modal" id="checkoutModal" role="dialog" aria-modal="true" aria-label="تأكيد الطلب">
+    <div class="check-circle">✓</div>
+    <h3 style="font-family: var(--font-display); font-size: 1.9rem; color: var(--gold-light); margin-bottom: 0.5rem;">تم استلام طلبك بنجاح</h3>
+    <p style="color: var(--sand); margin-bottom: 1.2rem;">
+      رقم الطلب: <strong id="orderNumber" style="color: var(--ivory);">AQ-000000</strong><br />
+      شكراً لاختيارك دار عَبَق. سيصلك تأكيد الشحن خلال دقائق.
+    </p>
+    <button type="button" class="btn btn-primary" id="checkoutClose">متابعة التسوق</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
